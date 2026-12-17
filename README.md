@@ -1,5 +1,7 @@
 # Manuel de Codage Texts for JSesh (and other projects)
 
+**Texts for JSesh V 9.+**
+
 Currently, JSesh includes a relatively large number of Manuel de codage texts. They can be found in JSesh distributions, but there are a number of problems :
 
 - the "life cycle" of texts is not the same as the one of the software itself. It would be very convenient to be able to give access to new texts without creating a new JSesh distribution for that purpose ;
