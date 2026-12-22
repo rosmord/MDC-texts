@@ -1,23 +1,49 @@
-++JSesh_Info 1.0 +s
-++JSesh_use_lines_for_shading false +s
-++JSesh_max_quadrant_width 22.0 +s
-++JSesh_line_skip 6.0 +s
-++JSesh_small_skip 2.0 +s
-++JSesh_column_skip 8.0 +s
-++JSesh_standard_sign_height 18.0 +s
-++JSesh_small_body_scale_limit 12.0 +s
+++JSesh_Info 2.0 +s
+++JSesh_alphabetic_text_baseline 4.0 +s
 ++JSesh_cartouche_line_width 1.0 +s
-++JSesh_small_sign_centered false +s
-++JSesh_page_direction LEFT_TO_RIGHT +s
+++JSesh_cartouchelinewidth 5.555556 +s
+++JSesh_cartouchemargin 11.111111 +s
+++JSesh_centresmallsigns no +s
+++JSesh_column_skip 8.0 +s
+++JSesh_columngap 44.444444 +s
+++JSesh_dir lr +s
+++JSesh_fit_lone_signs true +s
+++JSesh_fitsigns yes +s
+++JSesh_honourmaxquadratwidth yes +s
+++JSesh_hwtsquaresize 33.333333 +s
+++JSesh_layout lines +s
+++JSesh_limit_quadrat_width_in_lines true +s
+++JSesh_line_skip 6.0 +s
+++JSesh_linegap 33.333333 +s
 ++JSesh_max_quadrantHeight 18.0 +s
+++JSesh_max_quadrant_width 22.0 +s
+++JSesh_page_direction LEFT_TO_RIGHT +s
 ++JSesh_page_orientation HORIZONTAL +s
-+bStele di Nesumontu - Louvre C1 -    +s-!
-+l  Trascrizione geroglifica by Nico Pollone   +s-!
+++JSesh_quadratheight 100 +s
+++JSesh_quadratwidth 122.222222 +s
+++JSesh_redsigns colour +s
+++JSesh_retrograde no +s
+++JSesh_shading gray +s
+++JSesh_signgap 11.111111 +s
+++JSesh_signheight 100 +s
+++JSesh_small_body_scale_limit 12.0 +s
+++JSesh_small_sign_centered false +s
+++JSesh_small_skip 2.0 +s
+++JSesh_smallbodylimit 12 +s
+++JSesh_smalltextsize 40 +s
+++JSesh_standard_sign_height 18.0 +s
+++JSesh_textbaseline 22.222222 +s
+++JSesh_underlinegap 11.111111 +s
+++JSesh_uniformquadratscaling no +s
+++JSesh_unit 18 +s
+++JSesh_use_lines_for_shading false +s
++bStela Louvre C1 - Nesumontu+s-!
++iTrascrizione geroglifica by Nico Pollone+s-!
 +l   https://collections.louvre.fr/ark:/53355/cl010022807         +s-!
 +l   https://thesaurus-linguae-aegyptiae.de/text/EWT2WOJ7YVCOJK6SAS7KC7PXRI/sentences   +s-!
 !
 +b    Testo principale   +s-!
-PF2-|1-rnp_-t:zp_-h/:4_-Abd:4_-n_-N37:mw-$r-N116-$b-!
+PF2-|1-rnp_-t:zp_-h/:4_-Abd:4_-n_-N37:mw-N116-!
 PF2-|2-x:r_-Hm_-Z1:n_-S34\R45-G5-wHm_-ms_-w-t:Z3-sw:t-bit:t_-<-ra_-s_-Htp:t:p*ib_->-!
 PF2-|3-ra_-G39_-<-i-mn:n_-m:HAt_-t_->-anx_-ra:.\1-mi_-D&&&(t:N17_)-G5_-anx_-ms_-t:Z3_-nbty_-anx_-ms_-t:Z3_-sw:t_-bit:t_-<-ra_-kA_-L1_->-ra_:.\1-G39-!
 PF2-|4-<-wsr-s_-r:t_-z:n_->-anx_-ra_:.\1-mi_-D&&&(t:N17_)-G29_-Z1:k_-s:n_-mA_:mAa:a_-U7:r:r_-W14_-z:i*i_-s:n_-ir:r:r-H_-W14-z_:z:t_-s:n_-nb:t_-m_-Xr:r:t-ra*Z1:n:t-ra:nb-F39&&&x-nb-F39:t*Z1-!

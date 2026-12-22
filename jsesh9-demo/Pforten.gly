@@ -1,0 +1,103 @@
+++JSesh_Info 2.0 +s
+++JSesh_alphabetic_text_baseline 2.6667 +s
+++JSesh_cartouche_line_width 0.6667 +s
+++JSesh_cartouchelinewidth 5.555833 +s
+++JSesh_centresmallsigns no +s
+++JSesh_column_skip 5.3333 +s
+++JSesh_columngap 44.444167 +s
+++JSesh_columnquadratgap 33.3325 +s
+++JSesh_dir lr +s
+++JSesh_fit_lone_signs true +s
+++JSesh_fitsigns yes +s
+++JSesh_layout lines +s
+++JSesh_limit_quadrat_width_in_lines true +s
+++JSesh_limitquadratwidth yes +s
+++JSesh_line_skip 3.9999 +s
+++JSesh_linegap 33.3325 +s
+++JSesh_max_quadrantHeight 12.0 +s
+++JSesh_max_quadrant_width 14.6667 +s
+++JSesh_page_direction LEFT_TO_RIGHT +s
+++JSesh_page_height 841.89 +s
+++JSesh_page_margin_bottom 56.69 +s
+++JSesh_page_margin_left 56.69 +s
+++JSesh_page_margin_right 56.69 +s
+++JSesh_page_margin_top 56.69 +s
+++JSesh_page_orientation HORIZONTAL +s
+++JSesh_page_width 595.28 +s
+++JSesh_quadratgap 11.111667 +s
+++JSesh_quadratheight 100 +s
+++JSesh_quadratwidth 122.2225 +s
+++JSesh_shading gray +s
+++JSesh_signheight 100 +s
+++JSesh_small_body_scale_limit 9.0 +s
+++JSesh_small_sign_centered false +s
+++JSesh_small_skip 1.3334 +s
+++JSesh_smallbodylimit 9 +s
+++JSesh_standard_sign_height 12.0 +s
+++JSesh_textbaseline 22.2225 +s
+++JSesh_unit 12 +s
+++JSesh_use_lines_for_shading false +s
++lMittleres Register+s-![align=center]
++l18. Szene+s-![align=center]
++lIn der Sonnenbarke:+s-![align=center]
+![align=center]
+%zone[layout=columns](%tab-PF2-!
++l H+s-%tab-H*(kA:Z2)-D12-%tab-F51\R60-%tab-%insert[dir=b](mH,n)-%tab-siA-!
+%tab-PF2-!
++lR1+s-%tab-H*(kA:Z2)-D12-%tab-F51\R60-%tab-%insert[dir=bs](%insert[dir=te,dh=40](Sd,sic),n)-%tab-siA-!
+%tab-PF2-!
++lSI+s-%tab-H*(kA:Z2)-sic-%tab-F51\R60-%tab-%insert[dir=bs](%insert[dir=te,dh=40](Sd,sic),n)-%tab-%insert[dir=bs,target=2,dw=50](siA,A)-!
+%tab-PF1-!
++lSIs+s-%tab-%insert[dir=t,target=2](H,kA)-N33A-D12-%tab-F51\R60-%tab-%insert[dir=b](mH,n)-%tab-siA-!
+%tab-PF1-!
++lO+s-%tab-H*(kA:Z2)-D12-%tab-F51\R60-%tab-//-%tab-siA-!
+%tab-PF2-!
++lM+s-%tab-H*(kA:Z2)-D12-%tab-F51\\R60-%tab-%haplography[size=fill]-%tab-siA-!
+%tab-PF1-!
++lRIV+s-%tab-H*(kA:Z2)-D12-%tab-F51\\R60-%tab-%haplography[size=fill]-%tab-%haplography[size=fill]-!
+%tab-PF2-!
++lRVI+s-%tab-H*(kA:Z2)-D12*F51B*F51B*F51B-%tab[n=3]-%insert[dir=b](mH,n)-//-!
+)-![align=center]
+![align=center]
++lVier Ziehende (a):+s-![align=center]
+%zone[layout=columns](%tab-PF2-!
+sbA-A-pr-Z2-!
+PF2-!
+sbA-A-pr-Z2-!
+PF2-!
+sbA-A-pr-Z2-!
+PF1-!
+sbA-A-pr-Z2-!
+!
+sbA-A-pr-Z2-!
+!
+sbA-A-pr-Z2-!
+!
+%haplography[size=fill]-!
+!
+#b-..-..-..-#e-!
+)-![align=center]
+![align=center]
++lBeischrift (a)+s-![align=center]
+![align=center]
+%zone[layout=columns](PF2-!
++lH+s-z-T-sTA-D54-%tab-nTr*Z1-p:n-%tab-aA-%vkern-a-A-Y1-%tab-i-N-%tab-nTr-Z1-Z2-!
+PF2-!
++lRI+s-z-T-sTA-D54-%tab-nTr*(p:Z1)-n-%tab-aA-%vkern-a-A-Y1-%tab-i-n-%tab-nTrw-A40-Z2-!
+PF2-!
++lSI+s-z-T-sTA-D54-%tab-nTr*(Z1:p)-n-%tab-aA-%vkern-a-A-Y1-%tab-i*N-%tab-nTrw-!
+PF1-!
++lSIs+s-s*V2A-D54-%tab-%insert[dir=bs](nTr,Z1)*(p:n\70)-%tab-aA-%vkern-a-Y1-%tab-%insert[dir=bs](%insert[dir=be,dw=10,dh=30](i*(n:.),nTr*A40),Z1*Z1*Z1)-!
+PF2-!
++lO+s-z-T-sTA-D54-%tab-nTr*Z1-p:n-%tab-aA-%vkern-a-A-Y1-%tab-i-n-%tab-nTr*Z1-Z2-!
+PF2-!
++lM+s-z-T-sTA-D54-%tab-nTr*(Z1:p)-n-%tab-aA-%vkern-a-A-Y1-%tab-i*N-%tab-nTr*Z1-Z2-!
+PF1-!
++lTj+s-M-sTA-D54-%tab-%insert[dir=bs](nTr,Z1)*p-%tab-aA-%vkern-a-Y1-%tab-i*N-%tab-s\*Z3-!
+PF2-!
++lRIVa+s-z-T-Ff6-D54-%tab-nTr*(p:n\70)-%tab-aA-%vkern-a-Y1-%tab-i*N-%tab-nTr*(Z1:Z1*Z1*Z1)-!
+PF2-!
++lRIVb+s-z-T-sTA-D54-%tab-%insert[dir=bs](nTr,Z1)*(p:n\70)-%tab-aA-%vkern-a-Y1-%tab-i*N-%tab-%insert[dir=bs,target=2](Z1,nTr*(Z1:Z1*Z1*Z1))-!
+PF2-!
++lRVI+s-//-sTA-D54-%tab-%insert[dir=bs](nTr,Z1)-p:n-%tab-aA-%vkern-a-Y1-%tab-i-//-%tab-nTr*Z1-Z2-!
+)-![align=center]

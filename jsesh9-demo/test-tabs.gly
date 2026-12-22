@@ -1,0 +1,34 @@
+++JSesh_Info 1.0 +s
+++JSesh_alphabetic_text_baseline 4.0 +s
+++JSesh_cartouche_line_width 1.0 +s
+++JSesh_column_skip 8.0 +s
+++JSesh_limit_quadrat_width_in_lines true +s
+++JSesh_line_skip 6.0 +s
+++JSesh_max_quadrantHeight 18.0 +s
+++JSesh_max_quadrant_width 22.0 +s
+++JSesh_page_direction LEFT_TO_RIGHT +s
+++JSesh_page_height 841.89 +s
+++JSesh_page_margin_bottom 56.69 +s
+++JSesh_page_margin_left 56.69 +s
+++JSesh_page_margin_right 56.69 +s
+++JSesh_page_margin_top 56.69 +s
+++JSesh_page_orientation HORIZONTAL +s
+++JSesh_page_width 595.28 +s
+++JSesh_small_body_scale_limit 12.0 +s
+++JSesh_small_sign_centered false +s
+++JSesh_small_skip 2.0 +s
+++JSesh_standard_sign_height 18.0 +s
+++JSesh_use_lines_for_shading false +s
+i-w-r:a-ra-m-p*t:pt-!
+?2000-G41-A-r:a-G7-%insert[dir=te](G5,N19)-nTr-O29v-m-t:A-p:t-pt-G7-!
+%zone[layout=columns,quadratgap=15](i-w-%tab-r:a-ra-%tab-m-p*t:pt-!
+%tab-G41-A-r:a-G7-%insert[dir=te](G5,N19)-nTr-O29v-%tab-m-t:A-p:t-pt-G7-!
+)-![align=justify]
+%zone(i-w-%tab-r:a-ra-%tab[n=3,align=center]-m-p*t:pt-%tab[n=4,align=end]-!
+%tab-G41-A-r:a-G7-%tab-%insert[dir=te](G5,N19)-nTr-O29v-%tab-m-t:A-p:t-pt-G7-![align=justify]
+![align=justify]
+)-![align=justify]
+%zone[dir=rl](i-w-%tab-r:a-ra-%tab-m-p*t:pt-%tab[n=4,align=end]-!
+%tab-G41-A-%tab-r:a-G7-%insert[dir=te](G5,N19)-nTr-O29v-%tab[n=4]-m-t:A-p:t-pt-G7-![align=justify]
+![align=justify]
+)

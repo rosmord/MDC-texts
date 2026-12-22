@@ -6,6 +6,4 @@
 
   ![ro 8,10](det_hapy_hieratic.png)
   
-- TODO : decide what to do next.
-
- 
+- TODO : create fac-simile sign and add as embedded sign.
