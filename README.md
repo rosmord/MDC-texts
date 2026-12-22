@@ -1,4 +1,9 @@
-# Manuel de Codage Texts for JSesh (and other projects)
+# Manuel de Codage Texts for JSesh (and other projects) **JSesh 8 Branch**
+
+This branch of the JSesh texts contains texts which can be read by JSesh 8 (and 7). 
+
+The main branch has now switched to JSesh 9. I have created a specific branch to ease the job of users who need to use JSesh 7 or 8 compatible software.
+
 
 Currently, JSesh includes a relatively large number of Manuel de codage texts. They can be found in JSesh distributions, but there are a number of problems :
 
