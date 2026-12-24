@@ -1,17 +1,44 @@
-++JSesh_Info 1.0 +s
-++JSesh_use_lines_for_shading false +s
-++JSesh_max_quadrant_width 22.0 +s
-++JSesh_line_skip 6.0 +s
-++JSesh_small_skip 2.0 +s
-++JSesh_column_skip 8.0 +s
-++JSesh_standard_sign_height 18.0 +s
-++JSesh_small_body_scale_limit 12.0 +s
+++JSesh_Info 2.0 +s
+++JSesh_alphabetic_text_baseline 4.0 +s
 ++JSesh_cartouche_line_width 1.0 +s
-++JSesh_small_sign_centered false +s
-++JSesh_page_direction LEFT_TO_RIGHT +s
+++JSesh_cartouchelinewidth 5.555556 +s
+++JSesh_cartouchemargin 11.111111 +s
+++JSesh_centresmallsigns no +s
+++JSesh_column_skip 8.0 +s
+++JSesh_columngap 44.444444 +s
+++JSesh_dir lr +s
+++JSesh_fit_lone_signs true +s
+++JSesh_fitsigns yes +s
+++JSesh_honourmaxquadratwidth yes +s
+++JSesh_hwtsquaresize 33.333333 +s
+++JSesh_layout lines +s
+++JSesh_limit_quadrat_width_in_lines true +s
+++JSesh_line_skip 6.0 +s
+++JSesh_linegap 33.333333 +s
 ++JSesh_max_quadrantHeight 18.0 +s
+++JSesh_max_quadrant_width 22.0 +s
+++JSesh_page_direction LEFT_TO_RIGHT +s
 ++JSesh_page_orientation HORIZONTAL +s
+++JSesh_quadratheight 100 +s
+++JSesh_quadratwidth 122.222222 +s
+++JSesh_redsigns colour +s
+++JSesh_retrograde no +s
+++JSesh_shading gray +s
+++JSesh_signgap 11.111111 +s
+++JSesh_signheight 100 +s
+++JSesh_small_body_scale_limit 12.0 +s
+++JSesh_small_sign_centered false +s
+++JSesh_small_skip 2.0 +s
+++JSesh_smallbodylimit 12 +s
+++JSesh_smalltextsize 40 +s
+++JSesh_standard_sign_height 18.0 +s
+++JSesh_textbaseline 22.222222 +s
+++JSesh_underlinegap 11.111111 +s
+++JSesh_uniformquadratscaling no +s
+++JSesh_unit 18 +s
+++JSesh_use_lines_for_shading false +s
 +bStele of Neb-Wenenef  TT 157   +s-!
+!
 +lTrascrizione BY Nico pollone.   +s-!
 +bLicence : Creative commons CC-BY+s-!
 +l   Questa stele è definita "stele a parole creociate" “crossword  stele”. +s-!
@@ -22,7 +49,7 @@
 |1)-.-sw*t*di:Htp-W17-G1&t-A40-Z3-#b-.-.-#e-o:tA:tA:tA#12-nb:H*ra*H-S38-D&&&(t:tA):n\-Q2\:D4_-A40\70-[[-#b-nb-wn:n:n-f-#e-]]-U5:D36:Aa11-A2-di-?3700-$r-i-U1:x-$b-?4080-i-i-[{-F39:t*Z1-}]-n:Aa11:ib*Z1-A21-nb:U5:t*Z1-C10-G39&Z1-gb-b-A40-G36:D21-A21-n:Z2A*nTr-M23-A42-n:N9*X1-(Z1*Z1*Z1)^^^nTr-pr:r:D54-m-!
 |2)-.-F32:X1*Z1_-T3_-X1\120_-S1\120-M:tp*Z1:f-i-a:r:a-W*t:I15\120-N33AV-tp*Z1:F51*F51*F51:f-R7{{0,445,64}}**E11{{143,63,123}}**Z1{{1399,0,120}}-S:tA:Hr*Z1\120-[[-#b-..-..-..-.-#e-]]-A40:Z2\120-U7:r-?3700-$r-i-i-$b-?4080-A2-N6:Z1-A40-m-O28_-W24:O49-U28{{277,530,95}}**A40{{979,544,99}}**O22\178-W17-N14:t*Z1*pr-M18-A2-ti-i-i-A21-n:N14*A-A40:Z2-T21v-D35:xpr*t:f:Z4_-!
 |3)-.-L2:t*H8-S3\120-t&A_-i-i-A40:Z2-G39&Z1-nw*t:pt-F32:X1*Z1_:z-U7:r:n-[[-#b-..-..-.-#e-]]-W17-T18-p*t:pt:k-S3-?3700-$r-F39:Z1-$b-?4080-i-i-A1:Z2-G5-nfr-A40-nb:F40:t-Z2:ib-s-T32:M-A40:n-N6:Z1-M:p*t:pt-#b-..-#e-N-W11:t:pr-W17-O44-M13-A21-n:N9*X1-Z2{{0,511,65}}**R8{{381,0,99}}_-!
-|4)-.-nTr**wsr{{426,5,99}}**A40{{791,5,98}}-m\120-O6{{0,21,81}}**G36{{384,0,61}}**r{{388,633,66}}**m{{1085,44,74}}-<h3-E10\70-h1>-E10&Z1\70-anx\98**nb{{505,5,68}}**a{{542,413,52}}**n{{528,826,70}}-p*t:O49-F29-t:D53#24-#b-[[-..-#e-]]\70-H\98**n{{277,63,83}}**a{{306,652,62}}-E10&Z1:n-N6:Z1-M:F26:t*pr-?3700-$r-Dd-Dd-$b-?4080-W:niwt-Dd-t:niwt-E1-r:n:p*Z4-M6-A17-H-A24-x:f:t-G21&Z2:f-D59-w:t*Z4-F16:F16-m-nTr-nTr-nTr-D61-N14:A40-M:p*t:pt-!
+|4)-.-nTr**wsr{{426,5,99}}**A40{{791,5,98}}-m\120-O6{{0,21,81}}**G36{{384,0,61}}**r{{388,633,66}}**m{{1085,44,74}}-<h3-.\1:E10-h1>[square=20]-%insert[dir=te](E10,Z1\70)-anx\98**nb{{505,5,68}}**a{{542,413,52}}**n{{528,826,70}}-p*t:O49-F29-t:D53#24-#b-[[-..-#e-]]\70-H\98**n{{277,63,83}}**a{{306,652,62}}-E10&Z1:n-N6:Z1-M:F26:t*pr-?3700-$r-Dd-Dd-$b-?4080-W:niwt-Dd-t:niwt-E1-r:n:p*Z4-M6-A17-H-A24-x:f:t-G21&Z2:f-D59-w:t*Z4-F16:F16-m-nTr-nTr-nTr-D61-N14:A40-M:p*t:pt-!
 |5)-.-o*o:a-#b-.-.-#e-A40:o-m\98**N{{705,22,78}}-#b-.-#e-nb:G36-r{{9,0,144}}**S1{{0,497,99}}**t{{730,729,99}}-T21v-o:G36:r#34-#b-[[-..-..-.-#e-]]-Hr:Z1#34-aA:Y1:o-tp*Z1:N27-p*nTr:n-G36:r-?3700-$r-W14\99**W14{{369,1,99}}**W14{{749,4,99}}-$b-?4080-q-A28-H6-H6-t:Z4-S9-N10:W:D40-M:k:Z4-k:Z4:M2-A51-s-A40-pt:A51*s-i-i-A40:Z2-b*i:k-G6-$r-[{-$b-nTr-r:w:Y1-x:n:W-$r-}]-$b-G41-Hr:Z1-!
 |6)-.-z:D21:Aa1_-O33-G36:r:z-r:n:A&Z2-q-T14-D51:D40:N33A_:z-q-A28-Y1v-m-s-T:z-U39-#b-[[-..-.-#e-]]-b*t*b:f-t:f:f-sw\98**t{{522,686,100}}**A42A{{953,10,98}}-?3700-$r-x:r-$b-?4080-sw-t:n-i-i-A40-N33AV-imi-N14:t*pr-A40-s-i-w-ra:Z2:f-r:p*t:pt-N28:a:Y1-m-F26_:n:pr-N14:Z2-A40:Z2-mn:n:Y1-Hr:Z1-V23:d:V23:d-!
 |7)-.-R12A-i-s-sw-Hr*Z1:F18#34-H\88**d{{356,136,49}}**Q2{{315,503,54}}-s\98**mn{{243,129,71}}**n{{198,772,85}}-U32-Hr:Z1\70-G40{{0,111,72}}**Z1{{988,0,100}}-t:n:O40-Aa11v-P8_-m-#b-[[-..-..-#e-]]-S38\98**x{{458,15,71}}**f{{328,431,63}}**a{{344,755,45}}-d{{32,0,62}}**n{{0,377,67}}**f{{12,711,65}}-S45-?3700-$r-R8A-$b-?4080-imi-m-w:Z2-10:10:10-i-i-t:A40-N33AV-Hr:Z1-o:o-n:f:S:t:f-r:a-W:n:f-x:f:t-A&o:f-T28:r:f-p:W11-A:D26-T30:D40:n:f-P8_-W-i-i-A14:f-!
